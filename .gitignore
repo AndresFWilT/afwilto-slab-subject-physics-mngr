@@ -1,0 +1,82 @@
+# Gradle build files
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+out/
+
+# Eclipse
+.project
+.classpath
+.settings/
+.metadata/
+bin/
+
+# VS Code
+.vscode/
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
+
+# Temporary files
+tmp/
+*.tmp
+*.temp
+
+# Generated files
+*.class
+*.jar
+*.war
+*.ear
+*.nar
+*.zip
+*.tar.gz
+*.rar
+
+# Dependency directories
+.gradle
+
+# Build output
+target/
+
+# Spring Boot specific
+spring.log
+
+# OS files
+Thumbs.db
+
+# Application properties local
+application*.properties
+application*.yml
+
+# Environment
+.env
+
+# Maven
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+
+# Gradle wrapper caches
+.gradle
+
+# JetBrains Rider
+.idea/
+*.sln.iml
+
+*.md
+!README.md
+!docs/
+!docs/**/*.md

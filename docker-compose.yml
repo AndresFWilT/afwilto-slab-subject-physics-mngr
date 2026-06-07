@@ -1,0 +1,5 @@
+services:
+  api:
+    build: .
+    ports:
+      - "${API_PORT:-8087}:8080"
